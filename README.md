@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0045-jump-game-ii) |
+| [0046-permutations](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0046-permutations) |
 | [0053-maximum-subarray](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0055-jump-game) |
@@ -727,6 +728,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0022-generate-parentheses) |
+| [0046-permutations](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0078-subsets) |
 | [0095-unique-binary-search-trees-ii](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0113-path-sum-ii) |
