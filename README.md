@@ -241,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1401-circle-and-rectangle-overlapping) |
+| [1492-the-kth-factor-of-n](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1492-the-kth-factor-of-n) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1903-largest-odd-number-in-string](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1903-largest-odd-number-in-string) |
 | [1925-count-square-sum-triples](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1925-count-square-sum-triples) |
@@ -820,6 +821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0258-add-digits) |
+| [1492-the-kth-factor-of-n](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/4010-maximize-pair-strength-using-gcd) |
@@ -1173,4 +1175,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0051-n-queens) |
+## Prime Factorization
+|  |
+| ------- |
+| [1492-the-kth-factor-of-n](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1492-the-kth-factor-of-n) |
 <!---LeetCode Topics End-->
