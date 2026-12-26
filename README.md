@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0728-self-dividing-numbers) |
 | [0812-largest-triangle-area](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0836-rectangle-overlap) |
+| [0858-mirror-reflection](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0858-mirror-reflection) |
 | [0869-reordered-power-of-2](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0869-reordered-power-of-2) |
 | [0976-largest-perimeter-triangle](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0976-largest-perimeter-triangle) |
 | [1227-airplane-seat-assignment-probability](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1227-airplane-seat-assignment-probability) |
@@ -824,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0204-count-primes](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0258-add-digits) |
+| [0858-mirror-reflection](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0858-mirror-reflection) |
 | [1492-the-kth-factor-of-n](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1492-the-kth-factor-of-n) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1135,6 +1137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0812-largest-triangle-area](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0812-largest-triangle-area) |
 | [0836-rectangle-overlap](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0836-rectangle-overlap) |
+| [0858-mirror-reflection](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0858-mirror-reflection) |
 | [1266-minimum-time-visiting-all-points](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1266-minimum-time-visiting-all-points) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1401-circle-and-rectangle-overlapping) |
 ## Data Stream
@@ -1182,4 +1185,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1492-the-kth-factor-of-n](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1492-the-kth-factor-of-n) |
+## Least Common Multiple
+|  |
+| ------- |
+| [0858-mirror-reflection](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0858-mirror-reflection) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0858-mirror-reflection](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0858-mirror-reflection) |
 <!---LeetCode Topics End-->
