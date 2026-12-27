@@ -263,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 | [4010-maximize-pair-strength-using-gcd](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/4010-maximize-pair-strength-using-gcd) |
 ## Binary Search
 |  |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -678,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/3894-traffic-signal-color) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
