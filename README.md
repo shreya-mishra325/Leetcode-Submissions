@@ -1135,6 +1135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/shreya-mishra325/Leetcode-Submissions/tree/master/1791-find-center-of-star-graph) |
 ## Quicksort
 |  |
 | ------- |
